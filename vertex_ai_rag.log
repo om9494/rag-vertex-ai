@@ -1,0 +1,129 @@
+2025-08-27 19:37:22,624 - vertex-ai-rag - INFO - ===== VERTEX AI RAG PROCESS STARTED =====
+2025-08-27 19:37:22,625 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:37:22,625 - vertex-ai-rag - INFO - STEP 1: Initializing Vertex AI API
+2025-08-27 19:37:22,625 - vertex-ai-rag - INFO - Project ID: YOUR_PROJECT_ID, Location: us-central1
+2025-08-27 19:37:22,652 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:37:22,652 - vertex-ai-rag - INFO - STEP 2: Creating RAG Corpus
+2025-08-27 19:37:22,652 - vertex-ai-rag - INFO - Embedding model: text-embedding-005, Corpus name: YOUR_PROJECT_ID_rag_corpus
+2025-08-27 19:43:37,120 - vertex-ai-rag - INFO - ===== VERTEX AI RAG PROCESS STARTED =====
+2025-08-27 19:43:37,120 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:43:37,121 - vertex-ai-rag - INFO - STEP 1: Initializing Vertex AI API
+2025-08-27 19:43:37,121 - vertex-ai-rag - INFO - Project ID: rag-genai-470313, Location: us-central1
+2025-08-27 19:43:37,123 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:43:37,124 - vertex-ai-rag - INFO - STEP 2: Creating RAG Corpus
+2025-08-27 19:43:37,124 - vertex-ai-rag - INFO - Embedding model: text-embedding-005, Corpus name: rag-genai-470313_rag_corpus
+2025-08-27 19:46:00,000 - vertex-ai-rag - INFO - ===== VERTEX AI RAG PROCESS STARTED =====
+2025-08-27 19:46:00,000 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:46:00,000 - vertex-ai-rag - INFO - STEP 1: Initializing Vertex AI API
+2025-08-27 19:46:00,000 - vertex-ai-rag - INFO - Project ID: rag-genai-470313, Location: us-east1
+2025-08-27 19:46:00,003 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:46:00,003 - vertex-ai-rag - INFO - STEP 2: Creating RAG Corpus
+2025-08-27 19:46:00,003 - vertex-ai-rag - INFO - Embedding model: text-embedding-005, Corpus name: rag-genai-470313_rag_corpus
+2025-08-27 19:48:23,553 - vertex-ai-rag - INFO - ===== VERTEX AI RAG PROCESS STARTED =====
+2025-08-27 19:48:23,553 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:48:23,553 - vertex-ai-rag - INFO - STEP 1: Initializing Vertex AI API
+2025-08-27 19:48:23,554 - vertex-ai-rag - INFO - Project ID: rag-genai-470313, Location: us-east4
+2025-08-27 19:48:23,556 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:48:23,556 - vertex-ai-rag - INFO - STEP 2: Creating RAG Corpus
+2025-08-27 19:48:23,556 - vertex-ai-rag - INFO - Embedding model: text-embedding-005, Corpus name: rag-genai-470313_rag_corpus
+2025-08-27 19:50:26,421 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:50:26,422 - vertex-ai-rag - INFO - STEP 3: Listing RAG Corpora
+2025-08-27 19:50:28,883 - vertex-ai-rag - INFO -   Corpus 1: projects/rag-genai-470313/locations/us-east4/ragCorpora/2305843009213693952
+2025-08-27 19:50:28,883 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:50:28,883 - vertex-ai-rag - INFO - STEP 4: Importing Files to RAG Corpus
+2025-08-27 19:50:28,883 - vertex-ai-rag - INFO - Target corpus: projects/190875304849/locations/us-east4/ragCorpora/2305843009213693952
+2025-08-27 19:50:28,884 - vertex-ai-rag - INFO - Files to import: ['gs://rag-demo-bucket-123/legaldoc.pdf']
+2025-08-27 19:50:28,884 - vertex-ai-rag - INFO - Chunk size: 512, Overlap: 100
+2025-08-27 19:51:01,072 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:51:01,072 - vertex-ai-rag - INFO - STEP 5: Listing Files in RAG Corpus
+2025-08-27 19:51:03,128 - vertex-ai-rag - INFO -   File 1: legaldoc.pdf (Created: Unknown, Status: 1)
+2025-08-27 19:51:03,128 - vertex-ai-rag - INFO -     Source: gs://rag-demo-bucket-123/legaldoc.pdf
+2025-08-27 19:51:03,129 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:51:03,129 - vertex-ai-rag - INFO - STEP 6: Performing Direct Context Retrieval
+2025-08-27 19:51:03,129 - vertex-ai-rag - INFO - Query: 'What is RAG and why it is helpful?'
+2025-08-27 19:51:03,129 - vertex-ai-rag - INFO - Retrieval config: top_k=3, distance_threshold=0.5
+2025-08-27 19:51:06,163 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:51:06,163 - vertex-ai-rag - INFO - STEP 7: Generating Content with RAG using Gemini 2.0 Flash
+2025-08-27 19:51:06,163 - vertex-ai-rag - INFO - Query: 'What is RAG and why it is helpful?'
+2025-08-27 19:51:06,163 - vertex-ai-rag - INFO - Model: gemini-2.0-flash-001
+2025-08-27 19:51:10,463 - vertex-ai-rag - INFO - === RESPONSE TEXT ===
+2025-08-27 19:51:10,463 - vertex-ai-rag - INFO - RAG stands for Retrieval Augmented Generation.
+
+2025-08-27 19:51:10,464 - vertex-ai-rag - INFO - Token usage: Prompt: 9, Response: 8, Total: 17
+2025-08-27 19:51:10,464 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:51:10,464 - vertex-ai-rag - INFO - ===== VERTEX AI RAG PROCESS COMPLETED =====
+2025-08-27 19:51:10,464 - vertex-ai-rag - INFO - STEP 8: Cleaning up RAG resources
+2025-08-27 19:51:10,464 - vertex-ai-rag - INFO - Deleting corpus created in this run: projects/190875304849/locations/us-east4/ragCorpora/2305843009213693952
+2025-08-27 19:51:10,465 - vertex-ai-rag - INFO - Deleting RAG corpus: projects/190875304849/locations/us-east4/ragCorpora/2305843009213693952
+2025-08-27 19:54:01,194 - vertex-ai-rag - INFO - ===== VERTEX AI RAG PROCESS STARTED =====
+2025-08-27 19:54:01,195 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:54:01,195 - vertex-ai-rag - INFO - STEP 1: Initializing Vertex AI API
+2025-08-27 19:54:01,195 - vertex-ai-rag - INFO - Project ID: rag-genai-470313, Location: us-east4
+2025-08-27 19:54:01,198 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:54:01,198 - vertex-ai-rag - INFO - STEP 2: Creating RAG Corpus
+2025-08-27 19:54:01,198 - vertex-ai-rag - INFO - Embedding model: text-embedding-005, Corpus name: rag-genai-470313_rag_corpus
+2025-08-27 19:54:12,247 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:54:12,247 - vertex-ai-rag - INFO - STEP 3: Listing RAG Corpora
+2025-08-27 19:54:14,337 - vertex-ai-rag - INFO -   Corpus 1: projects/rag-genai-470313/locations/us-east4/ragCorpora/3379951520341557248
+2025-08-27 19:54:14,337 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:54:14,337 - vertex-ai-rag - INFO - STEP 4: Importing Files to RAG Corpus
+2025-08-27 19:54:14,337 - vertex-ai-rag - INFO - Target corpus: projects/190875304849/locations/us-east4/ragCorpora/3379951520341557248
+2025-08-27 19:54:14,337 - vertex-ai-rag - INFO - Files to import: ['gs://rag-demo-bucket-123/legaldoc.pdf']
+2025-08-27 19:54:14,337 - vertex-ai-rag - INFO - Chunk size: 512, Overlap: 100
+2025-08-27 19:54:24,899 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:54:24,899 - vertex-ai-rag - INFO - STEP 5: Listing Files in RAG Corpus
+2025-08-27 19:54:26,888 - vertex-ai-rag - INFO -   File 1: legaldoc.pdf (Created: Unknown, Status: 1)
+2025-08-27 19:54:26,888 - vertex-ai-rag - INFO -     Source: gs://rag-demo-bucket-123/legaldoc.pdf
+2025-08-27 19:54:26,888 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:54:26,888 - vertex-ai-rag - INFO - STEP 6: Performing Direct Context Retrieval
+2025-08-27 19:54:26,888 - vertex-ai-rag - INFO - Query: 'What is Lease Deed (for a term of years) Rent Agreement?'
+2025-08-27 19:54:26,888 - vertex-ai-rag - INFO - Retrieval config: top_k=3, distance_threshold=0.5
+2025-08-27 19:54:30,286 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:54:30,286 - vertex-ai-rag - INFO - STEP 7: Generating Content with RAG using Gemini 2.0 Flash
+2025-08-27 19:54:30,286 - vertex-ai-rag - INFO - Query: 'What is Lease Deed (for a term of years) Rent Agreement?'
+2025-08-27 19:54:30,286 - vertex-ai-rag - INFO - Model: gemini-2.0-flash-001
+2025-08-27 19:57:47,874 - vertex-ai-rag - INFO - ===== VERTEX AI RAG PROCESS STARTED =====
+2025-08-27 19:57:47,874 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:57:47,874 - vertex-ai-rag - INFO - STEP 1: Initializing Vertex AI API
+2025-08-27 19:57:47,875 - vertex-ai-rag - INFO - Project ID: rag-genai-470313, Location: us-east4
+2025-08-27 19:57:47,877 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:57:47,877 - vertex-ai-rag - INFO - STEP 2: Creating RAG Corpus
+2025-08-27 19:57:47,877 - vertex-ai-rag - INFO - Embedding model: text-embedding-004, Corpus name: rag-genai-470313_rag_corpus
+2025-08-27 19:58:17,771 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:58:17,771 - vertex-ai-rag - INFO - STEP 3: Listing RAG Corpora
+2025-08-27 19:58:19,781 - vertex-ai-rag - INFO -   Corpus 1: projects/rag-genai-470313/locations/us-east4/ragCorpora/3379951520341557248
+2025-08-27 19:58:19,782 - vertex-ai-rag - INFO -   Corpus 2: projects/rag-genai-470313/locations/us-east4/ragCorpora/6917529027641081856
+2025-08-27 19:58:19,782 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:58:19,782 - vertex-ai-rag - INFO - STEP 4: Importing Files to RAG Corpus
+2025-08-27 19:58:19,782 - vertex-ai-rag - INFO - Target corpus: projects/190875304849/locations/us-east4/ragCorpora/6917529027641081856
+2025-08-27 19:58:19,782 - vertex-ai-rag - INFO - Files to import: ['gs://rag-demo-bucket-123/legaldoc.pdf']
+2025-08-27 19:58:19,782 - vertex-ai-rag - INFO - Chunk size: 512, Overlap: 100
+2025-08-27 19:58:31,774 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:58:31,774 - vertex-ai-rag - INFO - STEP 5: Listing Files in RAG Corpus
+2025-08-27 19:58:33,899 - vertex-ai-rag - INFO -   File 1: legaldoc.pdf (Created: Unknown, Status: 1)
+2025-08-27 19:58:33,899 - vertex-ai-rag - INFO -     Source: gs://rag-demo-bucket-123/legaldoc.pdf
+2025-08-27 19:58:33,899 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:58:33,899 - vertex-ai-rag - INFO - STEP 6: Performing Direct Context Retrieval
+2025-08-27 19:58:33,899 - vertex-ai-rag - INFO - Query: 'What is Lease Deed (for a term of years) Rent Agreement?'
+2025-08-27 19:58:33,900 - vertex-ai-rag - INFO - Retrieval config: top_k=3, distance_threshold=0.5
+2025-08-27 19:58:37,216 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:58:37,216 - vertex-ai-rag - INFO - STEP 7: Generating Content with RAG using Gemini 2.0 Flash
+2025-08-27 19:58:37,216 - vertex-ai-rag - INFO - Query: 'What is Lease Deed (for a term of years) Rent Agreement?'
+2025-08-27 19:58:37,216 - vertex-ai-rag - INFO - Model: gemini-2.0-flash-001
+2025-08-27 19:58:42,891 - vertex-ai-rag - INFO - === RESPONSE TEXT ===
+2025-08-27 19:58:42,892 - vertex-ai-rag - INFO - A rent or lease agreement lays down the terms and conditions under which a property is rented or leased between a tenant and a landlord. A lease agreement is for leasing an immovable property for up to 11 months, while a rent agreement can be for more than a year. It is an essential document that evidences the leasing or renting of an immovable property and serves as a reference document for all parties involved, especially if a dispute arises.
+
+A lease deed or rent agreement should cover: personal details of the parties, rent and deposit details, duties and responsibilities of the parties, lease/rent duration, maintenance, electricity and water charges, lease/rent termination and extension, landlord's visitation rights, security amount, penalty clauses, property details, and general clauses like termination, applicable laws, and dispute settlement.
+
+To create a lease deed or rent agreement, there is no set procedure, but it should be drafted by a lawyer and carefully read by both parties. Changes can be made as needed, and once finalized, it should be signed by both parties with witnesses. It must be printed on stamp paper/e-stamp paper of proper value, depending on the State, and each party should keep a signed copy. ID proofs of the parties and documents evidencing the landlord's clear title of the property should be examined.
+
+2025-08-27 19:58:42,892 - vertex-ai-rag - INFO - Token usage: Prompt: 14, Response: 268, Total: 282
+2025-08-27 19:58:42,892 - vertex-ai-rag - INFO - ---------
+2025-08-27 19:58:42,892 - vertex-ai-rag - INFO - ===== VERTEX AI RAG PROCESS COMPLETED =====
+2025-08-27 19:58:42,892 - vertex-ai-rag - INFO - STEP 8: Cleaning up RAG resources
+2025-08-27 19:58:42,892 - vertex-ai-rag - INFO - Deleting corpus created in this run: projects/190875304849/locations/us-east4/ragCorpora/6917529027641081856
+2025-08-27 19:58:42,893 - vertex-ai-rag - INFO - Deleting RAG corpus: projects/190875304849/locations/us-east4/ragCorpora/6917529027641081856
+2025-08-27 20:46:57,201 - vertex-ai-rag - INFO - Initializing Vertex AI...
+2025-08-27 20:46:57,201 - vertex-ai-rag - INFO - Creating RAG Corpus...
+2025-08-27 20:47:09,251 - vertex-ai-rag - INFO - Importing PDF file...
+2025-08-27 20:49:43,940 - vertex-ai-rag - INFO - Cleaning up corpus...
